@@ -1,0 +1,6 @@
+(adjunte un video de 1 minuto para que se vea corriendo)
+(en mi cuenta de GitHub hay mas proyectos con otras herramientas, pueden revisar tambien)
+
+-Karate herramienta de automatización de código abierto para las pruebas de API.
+-Karate se ha hecho utimamente popular por su reporteria al igual que serenityREST pero con la diferencia que se codifica menos.
+-También tiene nuevas funcionalidades como las pruebas de rendimiento y ejecuciones en paralelo fácil de configurar.
